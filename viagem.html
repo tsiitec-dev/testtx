@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações de Viagem - Casamento Juliana & Armin</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+        
+        <section id="informacoes-voos" class="main-content-card section-spacing">
+            <a href="site-pt.html#dicas" class="back-link main-button">&larr; Voltar para as Dicas</a>
+            
+            <h2 class="section-title">INFORMAÇÕES DE VIAGEM</h2>
+            <div class="travel-info">
+                <h3>VOOS</h3>
+                <p>Você deve comprar seu voo para Guarulhos – São Paulo (GRU). Voos saindo da Alemanha, por exemplo, devem ser: FRA - GRU.</p>
+                <p>As companhias aéreas com voos diretos são Lufthansa e LATAM. Existem outras companhias, mas os voos são com escala.</p>
+                <p>Recomendamos chegar pelo menos 1 a 2 dias antes do casamento (13 ou 14.05.2026) devido ao jet lag, assim vocês podem descansar e aproveitar mais os próximos dias.</p>
+            </div>
+            
+            <div class="travel-info">
+                <h3>COMO CHEGAR EM SOROCABA</h3>
+                <p>A maneira mais conveniente de chegar em Sorocaba é contratando um transfer.</p>
+                <p>Por favor, nos informe seus dados de voo para que possamos organizar o transfer para você. As informações serão enviadas diretamente para o nosso e-mail.</p>
+                <form action="processar_viagem.php" method="POST" class="form-style">
+                    <input type="hidden" name="form_id" value="transfer">
+                    <label for="transfer-nome">Nome Completo</label>
+                    <input type="text" id="transfer-nome" name="nome" required>
+                    <label for="voo-ida">Data e Hora do Voo de Ida</label>
+                    <input type="text" id="voo-ida" name="voo_ida" placeholder="Ex: DD/MM/AAAA, HH:MM" required>
+                    <label for="voo-volta">Data e Hora do Voo de Volta</label>
+                    <input type="text" id="voo-volta" name="voo_volta" placeholder="Ex: DD/MM/AAAA, HH:MM" required>
+                    <button type="submit" class="main-button">Enviar Informações</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="roteiro" class="main-content-card section-spacing">
+            <h2 class="section-title">VENHA CONHECER O BRASIL COM A GENTE</h2>
+            <div class="travel-info">
+                <p>Após o casamento, viajaremos por alguns lugares do Brasil. Fiquem à vontade para se juntar a nós!</p>
+                <p>Por hora, o cronograma seria este (sujeito a confirmação). Hotéis e atrações serão divulgados posteriormente.</p>
+                
+                <div class="table-responsive">
+                    <table class="itinerary-table">
+                        <thead>
+                            <tr>
+                                <th>Data</th>
+                                <th>Dia</th>
+                                <th>Atividade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>13/05/2026</td><td>quarta</td><td>Chegada no Brasil</td></tr>
+                            <tr><td>14/05/2026</td><td>quinta</td><td>Chegada no Brasil</td></tr>
+                            <tr><td>15/05/2026</td><td>sexta</td><td>Casamento</td></tr>
+                            <tr><td>16/05/2026</td><td>sábado</td><td>Dia de descanso</td></tr>
+                            <tr><td>17/05/2026</td><td>domingo</td><td>Programação em breve</td></tr>
+                            <tr><td>18/05/2026</td><td>segunda</td><td>Voo São Paulo - Jericoacoara</td></tr>
+                            <tr><td>19/05/2026</td><td>terça</td><td>Jericoacoara</td></tr>
+                            <tr><td>20/05/2026</td><td>quarta</td><td>Jericoacoara</td></tr>
+                            <tr><td>21/05/2026</td><td>quinta</td><td>Jericoacoara</td></tr>
+                            <tr><td>22/05/2026</td><td>sexta</td><td>Jericoacoara</td></tr>
+                            <tr><td>23/05/2026</td><td>sábado</td><td>Voo Jericoacoara - São Paulo / São Paulo - Rio de Janeiro</td></tr>
+                            <tr><td>24/05/2026</td><td>domingo</td><td>Rio de Janeiro</td></tr>
+                            <tr><td>25/05/2026</td><td>segunda</td><td>Rio de Janeiro</td></tr>
+                            <tr><td>26/05/2026</td><td>terça</td><td>Rio de Janeiro - São Paulo</td></tr>
+                            <tr><td>27/05/2026</td><td>quarta</td><td>São Paulo</td></tr>
+                            <tr><td>28/05/2026</td><td>quinta</td><td>São Paulo - Alemanha</td></tr>
+                            <tr><td>29/05/2026</td><td>sexta</td><td>Chegada na Alemanha</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin-top: 30px;">Deixe seu nome e informe qual viagem você gostaria de participar ou se seguirá o cronograma completo!</p>
+                <form action="processar_viagem.php" method="POST" class="form-style">
+                    <input type="hidden" name="form_id" value="roteiro">
+                    <label for="roteiro-nome">Nome Completo</label>
+                    <input type="text" id="roteiro-nome" name="nome" required>
+                    <label for="roteiro-interesse">Qual viagem você gostaria de participar?</label>
+                    <textarea id="roteiro-interesse" name="interesse_roteiro" rows="4" required></textarea>
+                    <button type="submit" class="main-button">Enviar Informações</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>[Nome do Noivo] & [Nome da Noiva] • <span class="footer-date">[Dia].[Mês].[Ano]</span></p>
+        <p>© [Ano]. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js"></script>
+</body>
+</html>
